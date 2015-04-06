@@ -56,7 +56,7 @@ git remote set-url <REMOTENAME> <URL>
 Set a URL to a remote
 ***
 ```
-git pull <REMOTENAME> <BRANCHNAME>
+git pull <REMOTENAME> <BRANCH>
 ```
 Pull in changes (Download)
 ***
@@ -69,3 +69,4 @@ View remote connections
 git push <REMOTENAME> <BRANCH>
 ```
 Push changes. (Upload)
+>REMOTENAME refers to the name of the remote, by default is named **origin**.
