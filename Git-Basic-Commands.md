@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Git basic comands](#Git basic comands)
+2. [Remote repository](#Connect your local with your remote GitHub repository)
+
 ##Git basic comands
 ```
 git --version
