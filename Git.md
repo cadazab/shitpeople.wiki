@@ -69,4 +69,4 @@ View remote connections
 git push <REMOTENAME> <BRANCH>
 ```
 Push changes. (Upload)
->REMOTENAME refers to the name of the remote, by default is named **origin**.
+>REMOTENAME refers to the name of the remote, by default is named **origin**. And the default principal branch is called **master**.
