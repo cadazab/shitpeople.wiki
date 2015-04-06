@@ -70,3 +70,24 @@ git push <REMOTENAME> <BRANCH>
 ```
 Push changes. (Upload)
 >REMOTENAME refers to the name of the remote, by default is named **origin**. And the default principal branch is called **master**.
+
+##Forks and Branches
+Go to that site and click the fork button at the top right. Once the fork animation is complete, you've got a copy on your account. 
+```
+git clone <URLFROMGITHUB>
+```
+Clone in a local directory
+***
+```
+git branch <BRANCHNAME>
+```
+create a branch
+***
+```
+git checkout <BRANCHNAME>
+```
+Go into the branch
+***
+
+
+
