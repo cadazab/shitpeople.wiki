@@ -40,3 +40,15 @@ git commit -m <your commit mesage>
 git commit -m <your commit mesage>
 ```
 >You can view the difference between the file now and how it was at your last commit.
+
+##Connect your local with your remote GitHub repository
+
+```
+git remote add <REMOTENAME> <URL>
+```
+>Add remote connections
+
+```
+git remote set-url <REMOTENAME> <URL>
+```
+>Set a URL to a remote
