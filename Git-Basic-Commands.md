@@ -4,13 +4,7 @@
 git --version
 ```
 Shows the actual git version installed
-
-
-
-
-
-
-
+\s\s
 
 ```
 git config --global user.name <your name>
