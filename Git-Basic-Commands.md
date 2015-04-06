@@ -37,7 +37,7 @@ git commit -m <your commit mesage>
 >Commit; save the last changes into the branch, and record the change with the commit message
 
 ```
-git commit -m <your commit mesage>
+git diff
 ```
 >You can view the difference between the file now and how it was at your last commit.
 
