@@ -29,7 +29,7 @@ git add <file name>
 ```
 git add .
 ```
->To add all files change
+>To add all files
 
 ```
 git commit -m <your commit mesage>
