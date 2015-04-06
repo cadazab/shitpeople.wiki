@@ -52,3 +52,20 @@ git remote add <REMOTENAME> <URL>
 git remote set-url <REMOTENAME> <URL>
 ```
 >Set a URL to a remote
+
+```
+git pull <REMOTENAME> <BRANCHNAME>
+```
+>Pull in changes (Download)
+
+```
+git remote -v
+```
+>View remote connections
+
+```
+git push <REMOTENAME> <BRANCH>
+```
+>Push changes. (Upload)
+
+
