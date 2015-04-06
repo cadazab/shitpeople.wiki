@@ -1,12 +1,9 @@
 ##Git basic comands
-
 ```
 git --version
 ```
 Shows the actual git version installed.   
-
-
-
+***
 ```
 git config --global user.name <your name>
 git config --global user.email <your email>
