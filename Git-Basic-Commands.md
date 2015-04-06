@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Git basic comands](#git basic comands)
+1. [Git basic comands](#git-basic-comands)
 2. [Remote repository](#connect your local with your remote GitHub repository)
 
 ##Git basic comands
