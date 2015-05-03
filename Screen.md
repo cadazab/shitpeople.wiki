@@ -53,3 +53,8 @@ ctrl+a -r [SessionName]
 ```
 Reattach to screen session, if there is just one open, the name is not necessary.  
 
+***
+```
+ctrl+a -k or exit
+```
+Stop screen
