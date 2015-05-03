@@ -2,7 +2,7 @@
 1. [Git basic comands](#git-basic-comands)
 2. [Remote repository](#connect-your-local-with-your-remote-github-repository)
 
-##Git basic comands
+##Git basic commands
 ```
 git --version
 ```
